@@ -4,7 +4,11 @@
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Google Search Proxy is a Python service/CLI that runs humanized Google queries through Camoufox + Playwright and returns structured JSON (organic results, optional AI overview, metadata, and error model).
+Google Search Proxy is a Python service/CLI that runs humanized Google queries through Camoufox + Playwright and returns structured JSON (organic results, optional AI overview, metadata, and error model). 
+
+IMPORTANT - PLEASE READ THIS:
+
+This small piece of AI-generated software is for low volume testing and experimentation only. Integrating this into application software will break compliance with Google regulations resulting in a violation of usage terms of Google's search engine. Any other use than casual, low volume hobbyist use for research and experimentation is therefor highly discouraged. In any case, the author takes no liability whatsoever for using it. If you are unaware of this risks and liabilities you will carry on your own when using this piece of software, do not download or use it!
 
 ## Features
 
