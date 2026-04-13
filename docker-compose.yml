@@ -1,0 +1,14 @@
+services:
+  scraper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: google-search-proxy:latest
+    environment:
+      QUERY: ${QUERY:-github copilot cli}
+      NUM_RESULTS: ${NUM_RESULTS:-10}
+      LOCALE: ${LOCALE:-en-US}
+      COUNTRY: ${COUNTRY:-US}
+      GOOGLE_PROXY_SERVER: ${GOOGLE_PROXY_SERVER:-}
+    command: >
+      sh -c "google-proxy \"$${QUERY}\" --num-results \"$${NUM_RESULTS}\" --locale \"$${LOCALE}\" --country \"$${COUNTRY}\" $${GOOGLE_PROXY_SERVER:+--proxy $${GOOGLE_PROXY_SERVER}}"
