@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from google_proxy.serp_scraper import SERPScraper
-from tests.mocks import MockNode, MockPage
+from mocks import MockNode, MockPage
 
 
 def test_extract_results_deduplicates_and_filters_links(monkeypatch) -> None:
